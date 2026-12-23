@@ -30,6 +30,24 @@ pipelines, and the AI systems now reshaping how software is built and run.
 `LLM Applications` · `AI Agents` · `MCP` · `RAG` · `Prompt Engineering` ·
 `AI-DLC` · `Team Leadership`
 
+## Featured projects
+
+- **[release-assistant-mcp](https://github.com/pranay123111/release-assistant-mcp)** —
+  an MCP server giving AI assistants practical DevOps/release tools: semantic
+  versioning from Conventional Commits, changelog parsing, log summarization,
+  and endpoint health checks. TypeScript, Zod-validated tools, 29 tests, CI on
+  Node 20 and 22, Docker image running as non-root.
+- **[ai-agent-sample](https://github.com/pranay123111/ai-agent-sample)** —
+  a production-minded AI agent in TypeScript: planner, tool loop, and verifier,
+  with guardrails, structured tracing, and an eval harness. Runs with no API
+  key (deterministic mock provider); real models plug in behind the same
+  provider interface. 19 tests plus 5 eval scenarios, CI-gated.
+- **[fullstack-devops-sample](https://github.com/pranay123111/fullstack-devops-sample)** —
+  a full stack app with the DevOps around it: Node REST API and web UI,
+  health/readiness/metrics endpoints, structured logs, multi-stage Docker,
+  docker-compose, CI with a container smoke test, Kubernetes deployment, and
+  Terraform.
+
 ## Currently
 
 - Leading full stack, DevOps, and AI engineering work on production systems
